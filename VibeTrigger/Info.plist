@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Privacy - Bluetooth Peripheral Usage Description
+</key>
+	<string>VibeTrigger uses Bluetooth to broadcast your Trigger ID so nearby friends can be detected.
+</string>
+	<key>Privacy - Location Always and When In Use Usage Description
+</key>
+	<string>VibeTrigger uses your location to detect when a friend is nearby and trigger alerts.
+</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>bluetooth-central</string>
+	</array>
+</dict>
+</plist>
